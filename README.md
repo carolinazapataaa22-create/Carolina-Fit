@@ -1,2 +1,0 @@
-# Carolina-Fit
-Carolina-Fit
